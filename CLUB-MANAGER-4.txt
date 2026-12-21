@@ -1,0 +1,4 @@
+FEATURE 2: View Team Information
+- Display existing teams.
+- Show team details.
+- Allow manager to view team information.
