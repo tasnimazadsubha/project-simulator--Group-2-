@@ -1,0 +1,5 @@
+feature 1: user registration
+-create new user profiles
+-display a registration form 
+-validate required fields
+-save profiles only after valid submission 

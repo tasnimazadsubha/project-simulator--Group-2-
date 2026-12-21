@@ -1,0 +1,4 @@
+FEATURE 3: View Registered Users
+- Display all registered users.
+- Show relevant user information.
+- Allow administrator to search for users.
