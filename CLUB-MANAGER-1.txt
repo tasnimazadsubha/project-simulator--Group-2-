@@ -1,0 +1,5 @@
+FEATURE 1: Create New Teams
+- Create new club teams.
+- Enter team information.
+- Validate required fields.
+- Save team details.
