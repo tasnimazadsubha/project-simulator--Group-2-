@@ -1,0 +1,6 @@
+FEATURE 5: Generate Financial Summary
+- Select a date range.
+- Calculate total income.
+- Calculate total expenses.
+- Calculate remaining balance.
+- Display the financial summary.

@@ -1,0 +1,6 @@
+FEATURE 1: Record Club Income
+- Enter income amount.
+- Enter transaction date.
+- Select income category.
+- Add transaction description.
+- Validate and save income records.

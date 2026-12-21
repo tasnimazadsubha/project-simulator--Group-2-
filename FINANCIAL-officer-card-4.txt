@@ -1,0 +1,4 @@
+FEATURE 4: Filter Financial Records
+- Select financial records by date.
+- Filter records by category.
+- Display matching income and expense records.

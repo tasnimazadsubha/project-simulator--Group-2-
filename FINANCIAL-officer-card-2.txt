@@ -1,0 +1,6 @@
+FEATURE 2: Record Club Expenses
+- Enter expense amount.
+- Enter transaction date.
+- Select expense category.
+- Add transaction description.
+- Validate and save expense records.
