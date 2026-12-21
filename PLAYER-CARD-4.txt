@@ -1,0 +1,4 @@
+FEATURE 4: Request Profile Update
+- Allow players to submit profile update requests.
+- Display submitted requests to administrators.
+- Allow administrators to review requests.
