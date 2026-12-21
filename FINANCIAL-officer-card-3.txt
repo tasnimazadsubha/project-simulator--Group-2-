@@ -1,0 +1,4 @@
+FEATURE 3: Display Financial Records
+- Display recorded income.
+- Display recorded expenses.
+- Show dates and categories.
