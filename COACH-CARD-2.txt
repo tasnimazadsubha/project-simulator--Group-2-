@@ -1,0 +1,6 @@
+FEATURE 2: Create and Update Training Schedules
+- Enter training date.
+- Enter training time.
+- Enter training location.
+- Save training schedules.
+- Display schedules to relevant team members.
