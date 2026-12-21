@@ -1,0 +1,5 @@
+FEATURE 2: Add Players to a Team
+- Display registered players.
+- Select a player.
+- Assign the player to a team.
+- Update the team roster.
