@@ -1,0 +1,8 @@
+FEATURE 5: User Role and Account Management
+
+- Assign available roles to users.
+- Save the assigned role.
+- Apply corresponding access permissions.
+- Select accounts for deactivation.
+- Ask for confirmation before deactivation.
+- Prevent deactivated accounts from logging in.
