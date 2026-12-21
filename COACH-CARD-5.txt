@@ -1,0 +1,7 @@
+FEATURE 5: Player Performance Management
+
+- Select a training session.
+- Display the listed players.
+- Enter performance notes for players.
+- Save performance records.
+- Make records available to authorized users.
