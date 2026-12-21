@@ -1,0 +1,4 @@
+FEATURE 5: Publish Club Announcements
+- Write club announcements.
+- Publish announcements.
+- Display announcements to intended users.
