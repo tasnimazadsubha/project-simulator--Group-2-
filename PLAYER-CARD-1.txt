@@ -1,0 +1,4 @@
+FEATURE 1: View Personal Profile
+- Display personal information.
+- Show player profile details.
+- Allow players to view their own information after login.
