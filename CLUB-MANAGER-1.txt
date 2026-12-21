@@ -1,0 +1,6 @@
+
+FEATURE 1: Create and Manage Teams
+- Create new teams.
+- View existing teams.
+- Update team information.
+- Validate required fields before saving.
