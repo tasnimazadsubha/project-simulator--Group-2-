@@ -1,0 +1,5 @@
+FEATURE 2: User Login
+- Allow users to log in using username and password.
+- Verify user credentials.
+- Grant access only for valid credentials.
+- Display errors for invalid login details.
