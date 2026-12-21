@@ -1,0 +1,5 @@
+FEATURE 4: Update User Information
+- Select an existing user.
+- Edit permitted information.
+- Validate updated details.
+- Save changes.
