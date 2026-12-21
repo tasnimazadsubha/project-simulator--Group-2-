@@ -1,0 +1,4 @@
+FEATURE 5: View Training Schedules
+- Display upcoming training sessions.
+- Show training dates.
+- Show training times and locations.
