@@ -1,0 +1,4 @@
+FEATURE 1: View Team Player List
+- Display the current team roster.
+- Show relevant player details.
+- Allow authorized coaches to view their team.

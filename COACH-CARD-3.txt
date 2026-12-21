@@ -1,0 +1,5 @@
+FEATURE 3: Record Player Attendance
+- Select a training session.
+- Display listed players.
+- Mark players present or absent.
+- Save attendance records.

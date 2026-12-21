@@ -1,0 +1,4 @@
+FEATURE 4: View Individual Player Details
+- Select a player from the team roster.
+- Display the player's relevant information.
+- Restrict access to authorized coaches.
