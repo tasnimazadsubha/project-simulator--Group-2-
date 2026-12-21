@@ -1,0 +1,4 @@
+FEATURE 2: View Assigned Team Information
+- Display assigned team information.
+- Show relevant team details.
+- Allow players to check their team information.
