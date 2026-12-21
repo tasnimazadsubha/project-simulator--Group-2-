@@ -1,0 +1,5 @@
+FEATURE 3: Match Scheduling
+- Enter match date and time.
+- Enter venue and opponent.
+- Save match details.
+- Detect schedule conflicts.
